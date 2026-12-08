@@ -1,0 +1,136 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #3f4ae0;
+}
+
+
+header {
+    background: #202124;
+    padding: 20px 5%;
+    overflow: hidden;
+}
+
+.logo {
+    float: left;
+    font-size: 24px;
+    font-weight: bold;
+    color: #cf4646;
+}
+
+nav {
+    float:right;
+}
+
+nav li {
+    display:flex;
+    margin-left: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover, nav a.active {
+    color: #f59e0b;
+}
+
+
+main {
+    width: 90%;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.hero {
+    background: #1e3a8a;
+    color: white;
+    padding: 40px 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display:inline-flex;
+    background: #f59e0b;
+    color: #222;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    margin-top: 15px;
+}
+
+
+.grid {
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    gap: 1rem;
+}
+
+.card, form {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    justify-content: center;
+}
+
+.card {
+    display:block;
+    flex:auto;
+    max-width: 320px;
+    padding: 0;
+    margin: auto;
+    text-align: left;
+    box-sizing: border-box;
+    overflow: hidden;
+ 
+}
+
+.card img {
+   flex: 1 1 280px;
+   max-width: 350px;
+   padding: 15px;
+   text-align: center;
+   box-sizing: border-box;
+   flex-wrap: wrap;
+  height:auto;
+   object-fit: cover;
+   border-radius: 8px;
+   display: block;
+   margin: auto;
+   
+   ;
+}
+
+form {
+    padding: 25px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+footer{
+    color: #202124;
+    background-color: #798896;
+    text-align: center;
+    text-shadow: #f59e0b;
+    font-weight: bold;
+    
+}

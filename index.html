@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Innovators Club Buddo | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Tech Innovators Club Buddo</div>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html"> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Build Real Skills Beyond the Classroom</h1>
+            <p>Join Uganda's most active student tech club. Unlike passive lecture clubs, you build real projects every single week.</p>
+            <a href="contact.html" class="btn">Join the Club Today</a>
+        </section>
+
+        <section>
+            <h2>Why Choose Tech Innovators Club?</h2>
+            <div class="grid" style="margin-top: 1rem;">
+                <article class="card">
+                    <h3>1. Hands-On Projects</h3>
+                    <p>Other clubs only talk theory. We build working websites, apps, and hardware prototypes every semester.</p>
+                </article>
+                <article class="card">
+                    <h3>2. Beginner Friendly</h3>
+                    <p>No prior coding experience needed. Senior students mentor you step-by-step from day one.</p>
+                </article>
+                <article class="card">
+                    <h3>3. Industry Mentors</h3>
+                    <p>Connect directly with local software developers and participate in inter-university hackathons.</p>
+                </article>
+            </div>
+        </section>
+        
+        <section class="card" style="margin-top: 2rem;">
+            <h2>Find Your Club Squad</h2>
+            <p>Not sure where to start? Pick your main interest below:</p>
+            <label for="interestSelect">What excites you most?</label>
+            <select id="interestSelect">
+                <option value="">-- Choose an Interest --</option>
+                <option value="coding">Building Websites & Apps</option>
+                <option value="design">Graphic & UI Design</option>
+                <option value="speaking">Public Speaking & Tech Competitions</option>
+            </select>
+            <button type="button" class="btn" onclick="recommendTrack()">Find My Squad</button>
+            <p id="recommendationResult" role="status"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tech Innovators Club Buddo | Designed by SSENTAMU DAUGLAS 2026-B071-22003</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

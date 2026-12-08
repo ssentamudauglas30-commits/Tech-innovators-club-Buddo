@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Innovators Club Buddo | Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Tech Innovators Club Buddo</div>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html" class="active">Events</a></li>
+                <li><a href="contact.html"> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Upcoming Semester Events</h1>
+        <p>Filter events by category to plan your semester:</p>
+        <div style="margin: 1rem 0;">
+            <button class="btn" onclick="filterItems('all')">All Events</button>
+            <button class="btn" onclick="filterItems('workshop')">Workshops</button>
+            <button class="btn" onclick="filterItems('competition')">Competitions</button>
+        </div>
+
+        <div class="grid">
+            <article class="card filter-card" data-category="workshop">
+                <img src="./bootcamp.jfif" alt="HTML & CSS Bootcamp">
+                <h3>HTML & CSS Bootcamp</h3>
+                <p><strong>Date:</strong> December 14, 2026</p>
+                <p>Build and host your very first personal portfolio website in 3 hours.</p>
+            </article>
+
+            <article class="card filter-card" data-category="competition">
+                <img src="./hackson.jfif" alt="Campus Hackathon">
+                <h3>Campus Hackathon</h3>
+                <p><strong>Date:</strong> January 20, 2027</p>
+                <p>Compete in teams of 3 to solve real campus problems and win prizes.</p>
+            </article>
+
+            <article class="card filter-card" data-category="workshop">
+                <img src="./java.jfif" alt="Intro to JavaScript">
+                <h3>Intro to JavaScript</h3>
+                <p><strong>Date:</strong> February 5, 2027</p>
+                <p>Learn how to make websites interactive using simple functions and events.</p>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tech Innovators Club Buddo | Designed by SSENTAMU DAUGLAS 2026-B071-22003</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

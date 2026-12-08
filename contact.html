@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Innovators Club Buddo   | Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Tech Innovators Club Buddo</div>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 style="text-align: center; margin-bottom: 1rem;">Join the Club or Ask a Question</h1>
+        
+        <form id="clubForm" onsubmit="handleContactForm(event)">
+            <div><div><h1>CONTACT INFORMATION</h1> </div> <br>
+           <div><p>Tech Innovators Club Buddo</p></div><br>
+           <div> <p>Email:TechInnovatorsClub@gmail.com</p></div> <br>
+           <div><p>P.O Box45444444, wakiso, ug</p> </div><br>
+        </div> <br>
+        <div><p>phone:0776038864</p></div> <br>
+           
+            <label for="studentName">Full Name:</label>
+            <input type="text" id="studentName" placeholder="Enter your full name" required>
+
+            <label for="studentEmail">School Email Address:</label>
+            <input type="email" id="studentEmail" placeholder="you@student.umu.ac.ug" required>
+
+            <label for="squadChoice">Preferred Squad:</label>
+            <select id="squadChoice">
+                <option value="web">Web & App Builders</option>
+                <option value="design">Digital Media</option>
+                <option value="pitch">IT fundamentals</option>
+            </select>
+
+            <label for="message">Your Message or Question:</label>
+            <textarea id="message" rows="4" placeholder="Tell us what you hope to learn..."></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+            <p id="formFeedback" role="alert" style="margin-top: 1rem; font-weight: bold;"></p>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tech Innovators Club Buddo | Designed by SSENTAMU DAUGLAS 2026-B071-22003</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
